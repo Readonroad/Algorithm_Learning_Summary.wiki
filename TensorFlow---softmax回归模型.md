@@ -1,4 +1,5 @@
 1.基本语法
+
 placeholder 占位符，不代表具体的值，当tersorflow运行时需要赋值的标量
 x = tf.placeholder("float", shape =[none,784]);
 x = tf.placeholder("float", shape =[none,10]);
