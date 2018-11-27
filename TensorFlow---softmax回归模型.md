@@ -4,7 +4,7 @@
 x = tf.placeholder("float", shape =[none,784]);
 x = tf.placeholder("float", shape =[none,10]);
 none表示：任意维度，“float”:数据类型，shape参数可选，好处是可以捕捉到因数据维度不一致导致的错误
-## Variable 变量，
+## Variable 变量
 用来表示模型的参数，var = tf.Variale():定义一个变量
 W= tf.Variable(tf.zeros([784,10])) 初始值为0 的变量
 b=tf.Variable(tf.zeros([10]));
